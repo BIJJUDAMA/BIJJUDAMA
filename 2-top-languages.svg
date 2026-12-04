@@ -14,19 +14,19 @@
     
     <text x="30" y="35" class="title" fill="#fafafa">TOP LANGUAGES BY REPO</text>
     <line x1="30" y1="42" x2="160" y2="42" stroke="#ff0000" stroke-width="2" />
-    <path d="M 280.0 52.0 A 48 48 0 0 1 298.63596294548955 144.2346118451868" fill="none" stroke="#DA5B0B" stroke-width="14" />
+    <path d="M 280.0 52.0 A 48 48 0 0 1 298.63652489914034 144.23437509091454" fill="none" stroke="#DA5B0B" stroke-width="14" />
         <rect x="25" y="62" width="8" height="8" fill="#DA5B0B" />
         <text x="40" y="70" class="label">Jupyter Notebook <tspan fill="#fafafa" class="value">43.7%</tspan></text>
-        <path d="M 298.63596294548955 144.2346118451868 A 48 48 0 0 1 245.28758789420203 133.15189958052554" fill="none" stroke="#3178c6" stroke-width="14" />
+        <path d="M 298.63652489914034 144.23437509091454 A 48 48 0 0 1 245.288194411462 133.15253463588482" fill="none" stroke="#3178c6" stroke-width="14" />
         <rect x="25" y="78" width="8" height="8" fill="#3178c6" />
         <text x="40" y="86" class="label">TypeScript <tspan fill="#fafafa" class="value">19.2%</tspan></text>
-        <path d="M 245.28758789420203 133.15189958052554 A 48 48 0 0 1 232.51772218824198 92.9691185611595" fill="none" stroke="#00ADD8" stroke-width="14" />
+        <path d="M 245.288194411462 133.15253463588482 A 48 48 0 0 1 232.51756395618543 92.97018724679951" fill="none" stroke="#00ADD8" stroke-width="14" />
         <rect x="25" y="94" width="8" height="8" fill="#00ADD8" />
         <text x="40" y="102" class="label">Go <tspan fill="#fafafa" class="value">14.5%</tspan></text>
-        <path d="M 232.51772218824198 92.9691185611595 A 48 48 0 0 1 247.07600648844937 65.07134913496698" fill="none" stroke="#3572A5" stroke-width="14" />
+        <path d="M 232.51756395618543 92.97018724679951 A 48 48 0 0 1 247.07511230435222 65.0721920208413" fill="none" stroke="#3572A5" stroke-width="14" />
         <rect x="25" y="110" width="8" height="8" fill="#3572A5" />
         <text x="40" y="118" class="label">Python <tspan fill="#fafafa" class="value">10.6%</tspan></text>
-        <path d="M 247.07600648844937 65.07134913496698 A 48 48 0 0 1 256.19398932308013 58.3193827342927" fill="none" stroke="#f1e05a" stroke-width="14" />
+        <path d="M 247.07511230435222 65.0721920208413 A 48 48 0 0 1 256.1940895041728 58.31932551571818" fill="none" stroke="#f1e05a" stroke-width="14" />
         <rect x="25" y="126" width="8" height="8" fill="#f1e05a" />
         <text x="40" y="134" class="label">JavaScript <tspan fill="#fafafa" class="value">3.8%</tspan></text>
         </svg>
