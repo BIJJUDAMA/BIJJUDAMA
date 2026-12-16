@@ -14,19 +14,19 @@
     
     <text x="30" y="35" class="title" fill="#fafafa">TOP LANGUAGES BY COMMIT</text>
     <line x1="30" y1="42" x2="160" y2="42" stroke="#ff0000" stroke-width="2" />
-    <path d="M 280.0 52.0 A 48 48 0 0 1 321.92416743392675 123.3744344310632" fill="none" stroke="#3178c6" stroke-width="14" />
+    <path d="M 280.0 52.0 A 48 48 0 0 1 317.1274738934034 130.42286446563912" fill="none" stroke="#3178c6" stroke-width="14" />
         <rect x="25" y="62" width="8" height="8" fill="#3178c6" />
-        <text x="40" y="70" class="label">TypeScript <tspan fill="#fafafa" class="value">33.1%</tspan></text>
-        <path d="M 321.92416743392675 123.3744344310632 A 48 48 0 0 1 249.52849818679735 137.08756634302105" fill="none" stroke="#00ADD8" stroke-width="14" />
+        <text x="40" y="70" class="label">TypeScript <tspan fill="#fafafa" class="value">35.9%</tspan></text>
+        <path d="M 317.1274738934034 130.42286446563912 A 48 48 0 0 1 246.26524325512563 134.14624704655188" fill="none" stroke="#00ADD8" stroke-width="14" />
         <rect x="25" y="78" width="8" height="8" fill="#00ADD8" />
-        <text x="40" y="86" class="label">Go <tspan fill="#fafafa" class="value">27.9%</tspan></text>
-        <path d="M 249.52849818679735 137.08756634302105 A 48 48 0 0 1 236.01901089668263 80.77312824472268" fill="none" stroke="#3572A5" stroke-width="14" />
+        <text x="40" y="86" class="label">Go <tspan fill="#fafafa" class="value">26.5%</tspan></text>
+        <path d="M 246.26524325512563 134.14624704655188 A 48 48 0 0 1 236.56815983296144 79.56289502632977" fill="none" stroke="#3572A5" stroke-width="14" />
         <rect x="25" y="94" width="8" height="8" fill="#3572A5" />
-        <text x="40" y="102" class="label">Python <tspan fill="#fafafa" class="value">20.6%</tspan></text>
-        <path d="M 236.01901089668263 80.77312824472268 A 48 48 0 0 1 273.2134313240739 52.4821877018003" fill="none" stroke="#f1e05a" stroke-width="14" />
+        <text x="40" y="102" class="label">Python <tspan fill="#fafafa" class="value">19.6%</tspan></text>
+        <path d="M 236.56815983296144 79.56289502632977 A 48 48 0 0 1 273.5460188279063 52.435873528148754" fill="none" stroke="#f1e05a" stroke-width="14" />
         <rect x="25" y="110" width="8" height="8" fill="#f1e05a" />
-        <text x="40" y="118" class="label">JavaScript <tspan fill="#fafafa" class="value">16.2%</tspan></text>
-        <path d="M 273.2134313240739 52.4821877018003 A 48 48 0 0 1 280.0 52.0" fill="none" stroke="#DA5B0B" stroke-width="14" />
+        <text x="40" y="118" class="label">JavaScript <tspan fill="#fafafa" class="value">15.9%</tspan></text>
+        <path d="M 273.5460188279063 52.435873528148754 A 48 48 0 0 1 279.99999999999994 52.0" fill="none" stroke="#DA5B0B" stroke-width="14" />
         <rect x="25" y="126" width="8" height="8" fill="#DA5B0B" />
-        <text x="40" y="134" class="label">Jupyter Notebook <tspan fill="#fafafa" class="value">2.3%</tspan></text>
+        <text x="40" y="134" class="label">Jupyter Notebook <tspan fill="#fafafa" class="value">2.1%</tspan></text>
         </svg>
